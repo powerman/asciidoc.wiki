@@ -1,0 +1,47 @@
+Document Title
+==============
+Implicit Author Name <implicit@author.email>
+:Date:      Jan 2000
+:Revision:  1.0 must be set explicitly
+
+Author is {author} with email <{email}> +
+Version is {revision} at {date}
+
+Line
+with bad attribute {qwe} will NOT be
+deleted
+
+Escaped: \{qwe} and +++{qwe}+++
+
+== Level 1
+Text.
+
+=== Level 2
+Text.
+
+==== Level 3
+Text.
+
+===== Level 4
+Text.
+
+.Optional Title
+Usual
+paragraph.
+
+.Optional Title
+
+ Literal paragraph.
+  Must be indented.
+  
+.Optional Title
+
+[source,perl]
+die 'connect: '.$dbh->errstr;
+
+Not a code in next paragraph.
+
+|====
+|a  |b
+|cccc |dd
+|====
