@@ -4,7 +4,7 @@ Optional Author Name <optional@author.email>
 :Revision: 1.0
 :Some attribute: Some value
 :toc:
-:toclevels: 1
+:toclevels: 3
 
 ----
 // This is a single-line comment, it won't be rendered.
